@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "linomod:block/rune_stone_side",
+    "end": "linomod:block/rune_stone_top"
+  }
+}

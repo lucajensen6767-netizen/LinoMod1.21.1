@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "linomod:block/ward_beacon"
+    }
+  }
+}
